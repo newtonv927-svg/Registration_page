@@ -1,0 +1,35 @@
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  align-items: center;
+  background: 
+  b
+}
+
+.home-card {
+   display:flex;
+  flex-direction: column;
+  justify-content: center; 
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgb(216, 0, 0);
+}
+
+.home-btn {
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #dc3545;
+  color: white;
+  cursor: pointer;
+}
+
+.home-btn:hover {
+  background-color: #c82333;
+}

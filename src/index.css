@@ -1,0 +1,8 @@
+body {
+  background-image: url("AUDI 1.jpg");
+  background-size: cover;        /* Makes image cover whole screen */
+  background-position: center;   /* Centers the image */
+  background-repeat: no-repeat;  /* Prevents repeating */
+  height: 100vh;
+  margin: 0;
+}
